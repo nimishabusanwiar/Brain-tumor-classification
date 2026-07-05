@@ -1,0 +1,12 @@
+{
+    "best_model": "efficientnet_b0",
+    "test_accuracy": 0.946875,
+    "test_precision": 0.951166976791298,
+    "test_recall": 0.946875,
+    "test_f1": 0.9455979132646476,
+    "tumor_recall": 0.9683333333333334,
+    "false_negative_rate": 0.03166666666666667,
+    "false_negatives": 38,
+    "false_positives": 0,
+    "roc_auc_macro_ovr": 0.99350625
+}
